@@ -1,0 +1,95 @@
+# Simple Task Manager
+
+## Objective
+
+The Simple Task Manager is a web application developed using HTML, CSS, and JavaScript. It helps users manage their daily tasks by allowing them to add, complete, and delete tasks.
+
+---
+
+## Features
+
+- Add new tasks
+- Add tasks using the Enter key
+- Mark tasks as completed
+- Display completed tasks with a strikethrough effect
+- Delete tasks from the list
+- Simple and user-friendly interface
+
+---
+
+## Technologies Used
+
+- HTML
+- CSS
+- JavaScript
+
+---
+
+## Project Structure
+
+```
+Simple-Task-Manager
+│
+├── index.html
+├── style.css
+├── script.js
+└── README.md
+```
+
+---
+
+## How to Run the Project
+
+1. Download or clone the repository.
+2. Open the project folder.
+3. Double-click `index.html` or open it in a web browser.
+4. Start adding and managing tasks.
+
+---
+
+## Functional Requirements Implemented
+
+### Add Task
+
+- Enter a task name.
+- Click the **Add Task** button.
+- Press the **Enter** key to add a task.
+
+### View Tasks
+
+- All added tasks are displayed in a list.
+
+### Complete Task
+
+- Click the **Complete** button.
+- The task will be marked with a strikethrough effect.
+
+### Delete Task
+
+- Click the **Delete** button to remove a task.
+
+---
+
+## Sample Output
+
+Task List
+
+- Learn HTML
+- Learn CSS
+- Learn JavaScript
+
+---
+
+## Author
+
+Hanna Mathew
+
+---
+
+## GitHub Repository
+
+Add your GitHub repository link here after uploading the project:
+
+```
+https://github.com/your-username/Simple-Task-Manager
+```
